@@ -1,0 +1,512 @@
+{
+  "Buildings": [
+    {
+      "InternalName": "/Game/Chimera/Buildings/AcidExtractor/DA_AcidExtractor.DA_AcidExtractor",
+      "Name": "Sulfur Extractor"
+    },
+    {
+      "InternalName": "/Game/Chimera/Buildings/Assembler/DA_Assembler.DA_Assembler",
+      "Name": "Assembler"
+    },
+    {
+      "InternalName": "/Game/Chimera/Buildings/BaseCore/DA_BaseCore.DA_BaseCore",
+      "Name": "Base Core"
+    },
+    {
+      "InternalName": "/Game/Chimera/Buildings/Crafter/DA_Crafter.DA_Crafter",
+      "Name": "Fabricator"
+    },
+    {
+      "InternalName": "/Game/Chimera/Buildings/Furnace/DA_Furnace.DA_Furnace",
+      "Name": "Furnace"
+    },
+    {
+      "InternalName": "/Game/Chimera/Buildings/Hammer/DA_Hammer.DA_Hammer",
+      "Name": "Mega Press"
+    },
+    {
+      "InternalName": "/Game/Chimera/Buildings/GasExtractor/DA_GasExtractor.DA_GasExtractor",
+      "Name": "Helium-3 Extractor"
+    },
+    {
+      "InternalName": "/Game/Chimera/Buildings/MechanicalDrill/DA_MechanicalDrill.DA_MechanicalDrill",
+      "Name": "Ore Extractor"
+    },
+    {
+      "InternalName": "/Game/Chimera/Buildings/Refinery/DA_Refinery.DA_Refinery",
+      "Name": "Refinery"
+    },
+    {
+      "InternalName": "/Game/Chimera/Buildings/Smelter/DA_Smelter.DA_Smelter",
+      "Name": "Smelter"
+    },
+    {
+      "InternalName": "/Game/Chimera/Buildings/Synthetizer/DA_Synthetizer.DA_Synthetizer",
+      "Name": "Compounder"
+    }
+  ],
+  "Items": [
+  {
+    "ItemName": "Accumulator",
+    "InternalName": "/Game/Chimera/Crafting/CR_Accumulator.CR_Accumulator",
+    "BuildingName": "Assembler",
+    "AmountProduced": 1,
+    "Seconds": 6
+  },
+  {
+    "ItemName": "Applicator",
+    "InternalName": "/Game/Chimera/Crafting/CR_Syringe.CR_Syringe",
+    "BuildingName": "Fabricator",
+    "AmountProduced": 1,
+    "Seconds": 4
+  },
+  {
+    "ItemName": "Basic Building Material",
+    "InternalName": "/Game/Chimera/Crafting/CR_BasicBuildingMaterial.CR_BasicBuildingMaterial",
+    "BuildingName": "Fabricator",
+    "AmountProduced": 10,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Battery",
+    "InternalName": "/Game/Chimera/Crafting/CR_Battery.CR_Battery",
+    "BuildingName": "Mega Press",
+    "AmountProduced": 1,
+    "Seconds": 4
+  },
+  {
+    "ItemName": "Calcite Sheets",
+    "InternalName": "/Game/Chimera/Crafting/CR_CalciteSheets.CR_CalciteSheets",
+    "BuildingName": "Fabricator",
+    "AmountProduced": 2,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Calcium Block",
+    "InternalName": "/Game/Chimera/Crafting/CR_CalciumBlock.CR_CalciumBlock",
+    "BuildingName": "Smelter",
+    "AmountProduced": 2,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Calcium Ore (Impure)",
+    "InternalName": "/Game/Chimera/Crafting/MechanicalDrill/CR_CalciumOreImpure_MechanicalDrill.CR_CalciumOreImpure_MechanicalDrill",
+    "BuildingName": "Ore Extractor",
+    "AmountProduced": 2,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Calcium Ore (Pure)",
+    "InternalName": "/Game/Chimera/Crafting/MechanicalDrill/CR_CalciumOreImpure_MechanicalDrill.CR_CalciumOrePure_MechanicalDrill",
+    "BuildingName": "Ore Extractor",
+    "AmountProduced": 8,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Calcium Ore",
+    "InternalName": "/Game/Chimera/Crafting/MechanicalDrill/CR_CalciumOre_MechanicalDrill.CR_CalciumOre_MechanicalDrill",
+    "BuildingName": "Ore Extractor",
+    "AmountProduced": 4,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Calcium Powder",
+    "InternalName": "/Game/Chimera/Crafting/CR_CalciumPowder.CR_CalciumPowder",
+    "BuildingName": "Furnace",
+    "AmountProduced": 3,
+    "Seconds": 3
+  },
+  {
+    "ItemName": "Ceramics",
+    "InternalName": "/Game/Chimera/Crafting/CR_Ceramics.CR_Ceramics",
+    "BuildingName": "Furnace",
+    "AmountProduced": 2,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Chemicals",
+    "InternalName": "/Game/Chimera/Crafting/CR_Explosive.CR_Explosive",
+    "BuildingName": "Furnace",
+    "AmountProduced": 2,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Condenser",
+    "InternalName": "/Game/Chimera/Crafting/CR_Condenser.CR_Condenser",
+    "BuildingName": "Assembler",
+    "AmountProduced": 1,
+    "Seconds": 15
+  },
+  {
+    "ItemName": "Electromagnet",
+    "InternalName": "/Game/Chimera/Crafting/CR_Electromagnet.CR_Electromagnet",
+    "BuildingName": "Assembler",
+    "AmountProduced": 1,
+    "Seconds": 5
+  },
+  {
+    "ItemName": "Electromagnetic Coil",
+    "InternalName": "/Game/Chimera/Crafting/CR_ElectromagneticCoil.CR_ElectromagneticCoil",
+    "BuildingName": "Mega Press",
+    "AmountProduced": 1,
+    "Seconds": 4
+  },
+  {
+    "ItemName": "Electronics",
+    "InternalName": "/Game/Chimera/Crafting/CR_Electronics.CR_Electronics",
+    "BuildingName": "Furnace",
+    "AmountProduced": 1,
+    "Seconds": 5
+  },
+  {
+    "ItemName": "Generator",
+    "InternalName": "/Game/Chimera/Crafting/CR_Generator.CR_Generator",
+    "BuildingName": "Assembler",
+    "AmountProduced": 1,
+    "Seconds": 10
+  },
+  {
+    "ItemName": "Glass",
+    "InternalName": "/Game/Chimera/Crafting/CR_Glass.CR_Glass",
+    "BuildingName": "Furnace",
+    "AmountProduced": 1,
+    "Seconds": 3
+  },
+  {
+    "ItemName": "Hardening Agent",
+    "InternalName": "/Game/Chimera/Crafting/CR_HardeningAgent.CR_HardeningAgent",
+    "BuildingName": "Furnace",
+    "AmountProduced": 2,
+    "Seconds": 4
+  },
+  {
+    "ItemName": "Heat Resistant Sheet",
+    "InternalName": "/Game/Chimera/Crafting/CR_HeatResistantSheet.CR_HeatResistantSheet",
+    "BuildingName": "Furnace",
+    "AmountProduced": 1,
+    "Seconds": 4
+  },
+  {
+    "ItemName": "Heavy Ammo",
+    "InternalName": "/Game/Chimera/Crafting/CR_HeavyAmmo.CR_HeavyAmmo",
+    "BuildingName": "Mega Press",
+    "AmountProduced": 15,
+    "Seconds": 6
+  },
+  {
+    "ItemName": "Helium-3",
+    "InternalName": "/Game/Chimera/Crafting/CR_Helium.CR_Helium",
+    "BuildingName": "Helium-3 Extractor",
+    "AmountProduced": 8,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Impeller",
+    "InternalName": "/Game/Chimera/Crafting/CR_Impeller.CR_Impeller",
+    "BuildingName": "Mega Press",
+    "AmountProduced": 1,
+    "Seconds": 4
+  },
+  {
+    "ItemName": "Inductor",
+    "InternalName": "/Game/Chimera/Crafting/CR_Coil.CR_Coil",
+    "BuildingName": "Furnace",
+    "AmountProduced": 1,
+    "Seconds": 3
+  },
+  {
+    "ItemName": "Intermediate Building Material",
+    "InternalName": "/Game/Chimera/Crafting/CR_IntermediateBuildingMaterial.CR_IntermediateBuildingMaterial",
+    "BuildingName": "Mega Press",
+    "AmountProduced": 25,
+    "Seconds": 6
+  },
+  {
+    "ItemName": "Ion Injector",
+    "InternalName": "/Game/Chimera/Crafting/CR_IonInjector.CR_IonInjector",
+    "BuildingName": "Compounder",
+    "AmountProduced": 1,
+    "Seconds": 12
+  },
+  {
+    "ItemName": "Laser Emitter",
+    "InternalName": "/Game/Chimera/Crafting/CR_LaserEmitter.CR_LaserEmitter",
+    "BuildingName": "Assembler",
+    "AmountProduced": 1,
+    "Seconds": 6
+  },
+  {
+    "ItemName": "Lens",
+    "InternalName": "/Game/Chimera/Crafting/CR_Lens.CR_Lens",
+    "BuildingName": "Compounder",
+    "AmountProduced": 1,
+    "Seconds": 12
+  },
+  {
+    "ItemName": "Liquid Helium",
+    "InternalName": "/Game/Chimera/Crafting/CR_LiquidHelium.CR_LiquidHelium",
+    "BuildingName": "Compounder",
+    "AmountProduced": 1,
+    "Seconds": 3
+  },
+  {
+    "ItemName": "Nanofiber",
+    "InternalName": "/Game/Chimera/Crafting/CR_Nanofibre.CR_Nanofibre",
+    "BuildingName": "Compounder",
+    "AmountProduced": 1,
+    "Seconds": 5
+  },
+  {
+    "ItemName": "Nozzle",
+    "InternalName": "/Game/Chimera/Crafting/CR_Nozzle.CR_Nozzle",
+    "BuildingName": "Mega Press",
+    "AmountProduced": 1,
+    "Seconds": 5
+  },
+  {
+    "ItemName": "Pistol Ammo",
+    "InternalName": "/Game/Chimera/Crafting/CR_PistolAmmoItem.CR_PistolAmmoItem",
+    "BuildingName": "Fabricator",
+    "AmountProduced": 25,
+    "Seconds": 4
+  },
+  {
+    "ItemName": "Pressure Tank",
+    "InternalName": "/Game/Chimera/Crafting/CR_PressureTank.CR_PressureTank",
+    "BuildingName": "Assembler",
+    "AmountProduced": 1,
+    "Seconds": 12
+  },
+  {
+    "ItemName": "Pressurized Helium",
+    "InternalName": "/Game/Chimera/Crafting/CR_PressurizedHelium.CR_PressurizedHelium",
+    "BuildingName": "Refinery",
+    "AmountProduced": 1,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Pump",
+    "InternalName": "/Game/Chimera/Crafting/CR_Pump.CR_Pump",
+    "BuildingName": "Mega Press",
+    "AmountProduced": 1,
+    "Seconds": 10
+  },
+  {
+    "ItemName": "Resonator",
+    "InternalName": "/Game/Chimera/Crafting/CR_Resonator.CR_Resonator",
+    "BuildingName": "Assembler",
+    "AmountProduced": 1,
+    "Seconds": 12
+  },
+  {
+    "ItemName": "Rotor",
+    "InternalName": "/Game/Chimera/Crafting/CR_Rotor.CR_Rotor",
+    "BuildingName": "Fabricator",
+    "AmountProduced": 1,
+    "Seconds": 6
+  },
+  {
+    "ItemName": "Scanner",
+    "InternalName": "/Game/Chimera/Crafting/CR_Scanner.CR_Scanner",
+    "BuildingName": "Assembler",
+    "AmountProduced": 1,
+    "Seconds": 10
+  },
+  {
+    "ItemName": "Shotgun Ammo",
+    "InternalName": "/Game/Chimera/Crafting/CR_ShotgunAmmo.CR_ShotgunAmmo",
+    "BuildingName": "Mega Press",
+    "AmountProduced": 15,
+    "Seconds": 6
+  },
+  {
+    "ItemName": "Stabilizer",
+    "InternalName": "/Game/Chimera/Crafting/CR_Gyroscope.CR_Gyroscope",
+    "BuildingName": "Fabricator",
+    "AmountProduced": 1,
+    "Seconds": 6
+  },
+  {
+    "ItemName": "Standard Ammo",
+    "InternalName": "/Game/Chimera/Crafting/CR_StandardAmmo.CR_StandardAmmo",
+    "BuildingName": "Mega Press",
+    "AmountProduced": 20,
+    "Seconds": 6
+  },
+  {
+    "ItemName": "Stator",
+    "InternalName": "/Game/Chimera/Crafting/CR_Stator.CR_Stator",
+    "BuildingName": "Fabricator",
+    "AmountProduced": 1,
+    "Seconds": 3
+  },
+  {
+    "ItemName": "Sulfur Ore",
+    "InternalName": "/Game/Chimera/Crafting/CR_SulphurOre.CR_SulphurOre",
+    "BuildingName": "Sulfur Extractor",
+    "AmountProduced": 8,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Sulfuric Acid",
+    "InternalName": "/Game/Chimera/Crafting/CR_SulphuricAcid.CR_SulphuricAcid",
+    "BuildingName": "Refinery",
+    "AmountProduced": 1,
+    "Seconds": 0.5
+  },
+  {
+    "ItemName": "Superconductor",
+    "InternalName": "/Game/Chimera/Crafting/CR_Superconductor.CR_Superconductor",
+    "BuildingName": "Compounder",
+    "AmountProduced": 1,
+    "Seconds": 5
+  },
+  {
+    "ItemName": "Supermagnet",
+    "InternalName": "/Game/Chimera/Crafting/CR_Supermagnet.CR_Supermagnet",
+    "BuildingName": "Furnace",
+    "AmountProduced": 1,
+    "Seconds": 3
+  },
+  {
+    "ItemName": "Synthetic Resin",
+    "InternalName": "/Game/Chimera/Crafting/CR_SyntheticResin.CR_SyntheticResin",
+    "BuildingName": "Compounder",
+    "AmountProduced": 1,
+    "Seconds": 3
+  },
+  {
+    "ItemName": "Synthetic Silicon",
+    "InternalName": "/Game/Chimera/Crafting/CR_SilicaSand.CR_SilicaSand",
+    "BuildingName": "Furnace",
+    "AmountProduced": 2,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Titanium Bar",
+    "InternalName": "/Game/Chimera/Crafting/CR_TitaniumBar.CR_TitaniumBar",
+    "BuildingName": "Smelter",
+    "AmountProduced": 2,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Titanium Beam",
+    "InternalName": "/Game/Chimera/Crafting/CR_TitaniumBeam.CR_TitaniumBeam",
+    "BuildingName": "Fabricator",
+    "AmountProduced": 1,
+    "Seconds": 3
+  },
+  {
+    "ItemName": "Titanium Housing",
+    "InternalName": "/Game/Chimera/Crafting/CR_TitaniumHousing.CR_TitaniumHousing",
+    "BuildingName": "Furnace",
+    "AmountProduced": 1,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Titanium Ore (Impure)",
+    "InternalName": "/Game/Chimera/Crafting/MechanicalDrill/CR_TitaniumOreImpure_MechanicalDrill.CR_TitaniumOreImpure_MechanicalDrill",
+    "BuildingName": "Ore Extractor",
+    "AmountProduced": 2,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Titanium Ore (Pure)",
+    "InternalName": "/Game/Chimera/Crafting/MechanicalDrill/CR_TitaniumOrePure_MechanicalDrill.CR_TitaniumOrePure_MechanicalDrill",
+    "BuildingName": "Ore Extractor",
+    "AmountProduced": 8,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Titanium Ore",
+    "InternalName": "/Game/Chimera/Crafting/MechanicalDrill/CR_TitaniumOre_MechanicalDrill.CR_TitaniumOre_MechanicalDrill",
+    "BuildingName": "Ore Extractor",
+    "AmountProduced": 4,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Titanium Rod",
+    "InternalName": "/Game/Chimera/Crafting/CR_TitaniumRod.CR_TitaniumRod",
+    "BuildingName": "Fabricator",
+    "AmountProduced": 1,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Titanium Sheet",
+    "InternalName": "/Game/Chimera/Crafting/CR_TitaniumSheet.CR_TitaniumSheet",
+    "BuildingName": "Fabricator",
+    "AmountProduced": 2,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Tube",
+    "InternalName": "/Game/Chimera/Crafting/CR_Tube.CR_Tube",
+    "BuildingName": "Fabricator",
+    "AmountProduced": 2,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Turbine",
+    "InternalName": "/Game/Chimera/Crafting/CR_Turbine.CR_Turbine",
+    "BuildingName": "Mega Press",
+    "AmountProduced": 1,
+    "Seconds": 6
+  },
+  {
+    "ItemName": "Valve",
+    "InternalName": "/Game/Chimera/Crafting/CR_Valve.CR_Valve",
+    "BuildingName": "Mega Press",
+    "AmountProduced": 1,
+    "Seconds": 10
+  },
+  {
+    "ItemName": "Wolfram Bar",
+    "InternalName": "/Game/Chimera/Crafting/CR_WolframBar.CR_WolframBar",
+    "BuildingName": "Smelter",
+    "AmountProduced": 2,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Wolfram Ore (Impure)",
+    "InternalName": "/Game/Chimera/Crafting/MechanicalDrill/CR_WolframOreImpure_MechanicalDrill.CR_WolframOreImpure_MechanicalDrill",
+    "BuildingName": "Ore Extractor",
+    "AmountProduced": 2,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Wolfram Ore (Pure)",
+    "InternalName": "/Game/Chimera/Crafting/MechanicalDrill/CR_WolframOrePure_MechanicalDrill.CR_WolframOrePure_MechanicalDrill",
+    "BuildingName": "Ore Extractor",
+    "AmountProduced": 8,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Wolfram Ore",
+    "InternalName": "/Game/Chimera/Crafting/MechanicalDrill/CR_WolframOre_MechanicalDrill.CR_WolframOre_MechanicalDrill",
+    "BuildingName": "Ore Extractor",
+    "AmountProduced": 4,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Wolfram Plate",
+    "InternalName": "/Game/Chimera/Crafting/CR_WolframPlate.CR_WolframPlate",
+    "BuildingName": "Fabricator",
+    "AmountProduced": 1,
+    "Seconds": 1
+  },
+  {
+    "ItemName": "Wolfram Powder",
+    "InternalName": "/Game/Chimera/Crafting/CR_WolframPowder.CR_WolframPowder",
+    "BuildingName": "Furnace",
+    "AmountProduced": 3,
+    "Seconds": 2
+  },
+  {
+    "ItemName": "Wolfram Wire",
+    "InternalName": "/Game/Chimera/Crafting/CR_WolframWire.CR_WolframWire",
+    "BuildingName": "Fabricator",
+    "AmountProduced": 2,
+    "Seconds": 4
+  }
+]
+}
