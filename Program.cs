@@ -185,6 +185,7 @@ namespace RuptureProduction
             if (args.Length == 0)
             {
                 Console.WriteLine("File name not specified.");
+                Console.WriteLine("Save games are in C:\\Program Files (x86)\\Steam\\userdata\\[Number]\\1631270\\remote\\Saved\\SaveGames.");
                 return;
             }
 
@@ -192,7 +193,7 @@ namespace RuptureProduction
 
             if (!File.Exists(fileName))
             {
-                Console.WriteLine($"File not found {fileName}");
+                Console.WriteLine($"File not found: {fileName}");
                 return;
             }
 
